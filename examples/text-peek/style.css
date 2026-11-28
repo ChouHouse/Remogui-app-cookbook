@@ -1,0 +1,8 @@
+body { display: flex; flex-direction: column; }
+.bar { display: flex; gap: 8px; align-items: center; padding: 8px 10px; border-bottom: 1px solid color-mix(in srgb, var(--text) 15%, transparent); }
+.bar .path { flex: 1; color: var(--muted); font-size: 12.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bar .state { color: var(--muted); font-size: 12px; }
+button { padding: 4px 12px; border-radius: 6px; border: 1px solid color-mix(in srgb, var(--text) 25%, transparent); background: transparent; color: inherit; font: inherit; cursor: pointer; }
+button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+button:disabled { opacity: .5; cursor: default; }
+textarea { flex: 1; border: 0; outline: 0; resize: none; padding: 12px; background: transparent; color: inherit; font: 13px/1.5 ui-monospace, "SF Mono", Menlo, Consolas, monospace; }

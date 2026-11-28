@@ -1,0 +1,3 @@
+{
+  "en": { "name": "Mini Shell", "輸入指令，按 Enter 送出": "Type a command, press Enter", "中斷": "Interrupt", "命令列已結束。": "The shell has ended.", "無法開啟命令列：{0}": "Cannot open a shell: {0}" }
+}

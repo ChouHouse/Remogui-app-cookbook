@@ -1,0 +1,6 @@
+/* Loaded after the system's base style, which sets the font and these
+   colours: --accent, --text, --muted, --surface (light or dark). */
+main { padding: 16px 20px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+h1 { margin: 0; font-size: 20px; }
+button { padding: 6px 14px; border-radius: 6px; border: 0; background: var(--accent); color: #fff; font: inherit; cursor: pointer; }
+.muted { color: var(--muted); }

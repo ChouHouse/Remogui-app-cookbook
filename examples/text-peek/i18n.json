@@ -1,0 +1,8 @@
+{
+  "en": {
+    "name": "Text Peek", "開啟…": "Open…", "儲存": "Save", "還沒開啟檔案": "No file open",
+    "已儲存": "Saved", "未儲存": "Not saved", "無法開啟：{0}": "Cannot open: {0}", "無法儲存：{0}": "Cannot save: {0}",
+    "檔案已被修改": "The file has changed", "{0} 在你開啟之後被別人改過了。要覆蓋它嗎？": "{0} was changed by someone else after you opened it. Overwrite it?",
+    "覆蓋": "Overwrite", "取消": "Cancel", "檔案太大，最多 16 MB": "The file is too large (at most 16 MB)"
+  }
+}

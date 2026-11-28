@@ -1,0 +1,12 @@
+{
+  "id": "text-peek",
+  "name": "文字速改",
+  "version": "1.0.0",
+  "description": "Opens a text file from the file manager, edits it, and saves it without overwriting someone else's changes.",
+  "entry": "index.js",
+  "icon": "icon.svg",
+  "opens": { "extensions": ["txt", "log", "md", "conf", "ini"], "folders": false },
+  "permissions": ["fs"],
+  "i18n": "i18n.json",
+  "minRemogui": "1.0"
+}

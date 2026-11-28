@@ -1,0 +1,6 @@
+body { display: flex; flex-direction: column; background: #14181e; color: #d8dee9; }
+pre { flex: 1; margin: 0; padding: 10px 12px; overflow: auto; white-space: pre-wrap; word-break: break-all; font: 13px/1.45 ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+.bar { display: flex; gap: 8px; padding: 8px; border-top: 1px solid #2a313b; }
+input { flex: 1; padding: 6px 10px; border-radius: 6px; border: 1px solid #2a313b; background: #0e1116; color: inherit; font: 13px ui-monospace, Menlo, Consolas, monospace; outline: none; }
+input:focus { border-color: var(--accent); }
+button { padding: 4px 12px; border-radius: 6px; border: 1px solid #2a313b; background: transparent; color: inherit; font: inherit; cursor: pointer; }

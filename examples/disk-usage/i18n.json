@@ -1,0 +1,6 @@
+{
+  "en": {
+    "name": "Disk Usage", "計算中…": "Counting…", "重新計算": "Count again", "無法計算：{0}": "Cannot count: {0}",
+    "{0} 的用量": "Usage of {0}", "合計 {0}": "Total {0}", "這個資料夾是空的": "This folder is empty"
+  }
+}

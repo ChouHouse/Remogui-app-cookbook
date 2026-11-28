@@ -1,0 +1,24 @@
+name: Pack examples
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  pack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Pack every template and example
+        run: |
+          mkdir -p dist
+          for d in templates/* examples/*; do
+            node tools/pack.mjs "$d" "dist/$(basename "$d").rgapp"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rgapp-packages
+          path: dist/*.rgapp

@@ -1,0 +1,13 @@
+{
+  "id": "disk-usage",
+  "name": "空間用量",
+  "version": "1.0.0",
+  "description": "Shows which folders take the most space, using du on the host.",
+  "entry": "index.js",
+  "icon": "icon.svg",
+  "opens": { "extensions": [], "folders": true },
+  "permissions": ["exec"],
+  "requires": [{ "command": "du", "install": "apt install coreutils" }, "sort"],
+  "i18n": "i18n.json",
+  "minRemogui": "1.0"
+}

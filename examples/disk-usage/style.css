@@ -1,0 +1,9 @@
+main { padding: 14px 18px; display: flex; flex-direction: column; gap: 8px; }
+header { display: flex; gap: 10px; align-items: baseline; }
+h1 { margin: 0; font-size: 16px; flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+button { padding: 4px 12px; border-radius: 6px; border: 1px solid color-mix(in srgb, var(--text) 25%, transparent); background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.row { display: grid; grid-template-columns: 1fr 80px; gap: 2px 10px; align-items: center; }
+.row .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.row .size { text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
+.row .bar { grid-column: 1 / -1; height: 4px; border-radius: 2px; background: var(--accent); }
+.note { color: var(--muted); }

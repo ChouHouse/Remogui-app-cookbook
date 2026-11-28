@@ -1,0 +1,13 @@
+{
+  "id": "my-app",
+  "name": "我的應用程式",
+  "version": "0.1.0",
+  "description": "What this app does, in one sentence.",
+  "entry": "index.js",
+  "icon": "icon.svg",
+  "opens": { "extensions": [], "folders": false },
+  "permissions": [],
+  "requires": [],
+  "i18n": "i18n.json",
+  "minRemogui": "1.0"
+}

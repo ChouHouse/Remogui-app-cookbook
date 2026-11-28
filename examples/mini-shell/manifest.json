@@ -1,0 +1,12 @@
+{
+  "id": "mini-shell",
+  "name": "迷你命令列",
+  "version": "1.0.0",
+  "description": "A shell on the host with one line to type into: the smallest use of the terminal permission.",
+  "entry": "index.js",
+  "icon": "icon.svg",
+  "opens": { "extensions": [], "folders": true },
+  "permissions": ["terminal"],
+  "i18n": "i18n.json",
+  "minRemogui": "1.0"
+}
